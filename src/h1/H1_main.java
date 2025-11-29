@@ -21,12 +21,12 @@ public class H1_main
 		{
 			if(b[b.length-1-i]!=a[i])
 			{
-				System.out.println("falsch");
+				//System.out.println("falsch");
 				return false;
 			}
 			
 		}
-		System.out.print("richtig");
+		//System.out.print("richtig");
 		
 		return true;
 		
