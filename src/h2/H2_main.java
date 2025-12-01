@@ -6,10 +6,10 @@ public class H2_main
 	
 	public static void main (String args[])
 	{
-		int[]a= {4,3,2,2};
-		int[]b = {4,3,2,2};
+		//int[]a= {4,3,2,2};
+		//int[]b = {4,3,2,2};
 		
-		compareArrays(a,b);
+		//compareArrays(a,b);
 	}
 	
 	

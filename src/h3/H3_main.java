@@ -5,10 +5,10 @@ public class H3_main
 	
 	public static void main (String args[])
 	{
-		int[]a= {3,2,2,4,8};
-		int[]b = {4,3,8,2,2};
+		//int[]a= {3,2,2,4,8};
+		//int[]b = {4,3,8,2,2};
 		
-		compareArrays(a,b);
+		//compareArrays(a,b);
 	}
 	
 	
@@ -59,7 +59,7 @@ public class H3_main
 			{
 				if(a[i]!=b[i])
 				{
-					System.out.println("falsch");
+					//System.out.println("falsch");
 				
 					return false;
 				}
@@ -68,7 +68,7 @@ public class H3_main
 			
 			}
 			
-		System.out.println("richtig");
+		//System.out.println("richtig");
 			return true;
 		
 	}
